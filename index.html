@@ -4,147 +4,317 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>صدقة جارية عن روح المغفور له صدقي صالح</title>
-<link href="https://googleapis.com" rel="stylesheet">
 <style>
-:root{--p:#0f3d2e;--s:#1e6049;--g:#c9a227;--bg:#f4f6f5;--c:#ffffff;--t:#1c252c;--b:#e0e5e2}
+:root{--p:#0f3d2e;--s:#1e6049;--g:#c9a227;--bg:#f4f6f5;--c:#fff;--t:#1c252c;--b:#e0e5e2}
 body.dark{--bg:#121715;--c:#1c2421;--t:#e8ecea;--b:#2c3833}
-*{box-sizing:border-box;margin:0;padding:0;font-family:'Cairo',sans-serif}
-body{background:var(--bg);color:var(--t);line-height:1.7;transition:.3s}
-.top-bar{background:#09261d;color:#fff;padding:.5rem 1rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;font-size:.85rem;border-bottom:1px solid var(--g)}
-.btn-sm{background:var(--g);color:#09261d;border:none;padding:.25rem .8rem;border-radius:15px;font-weight:700;cursor:pointer}
-header{background:linear-gradient(135deg,var(--p),var(--s));color:#fff;text-align:center;padding:2rem 1rem;border-bottom:4px solid var(--g)}
-header h1{font-family:'Amiri',serif;font-size:2.2rem;margin:.3rem 0}
-.dua{background:rgba(0,0,0,.22);padding:1rem;border-radius:10px;margin:.8rem auto;font-family:'Amiri',serif;font-size:1.25rem;max-width:750px;border:1px solid rgba(201,162,39,.4)}
-.wa{background:#25D366;color:#fff;text-decoration:none;padding:.5rem 1.3rem;border-radius:20px;font-weight:700;font-size:.9rem;display:inline-block;margin-top:.5rem}
-nav{display:flex;justify-content:center;gap:.4rem;flex-wrap:wrap;background:var(--c);padding:.7rem;box-shadow:0 2px 10px rgba(0,0,0,.08);position:sticky;top:0;z-index:99;border-bottom:1px solid var(--b)}
-nav button{background:transparent;border:1px solid var(--s);color:var(--t);padding:.4rem .9rem;border-radius:20px;cursor:pointer;font-weight:600;font-size:.9rem}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Tahoma,Arial,sans-serif}
+body{background:var(--bg);color:var(--t);line-height:1.7}
+.top{background:#09261d;color:#fff;padding:8px 15px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;font-size:14px;border-bottom:2px solid var(--g)}
+.btn-s{background:var(--g);color:#09261d;border:none;padding:5px 14px;border-radius:15px;font-weight:bold;cursor:pointer}
+header{background:linear-gradient(135deg,var(--p),var(--s));color:#fff;text-align:center;padding:30px 15px;border-bottom:4px solid var(--g)}
+header h1{font-size:28px;margin:8px 0}
+.dua{background:rgba(0,0,0,.25);padding:15px;border-radius:10px;margin:12px auto;font-size:18px;max-width:750px;border:1px solid var(--g)}
+.wa{background:#25D366;color:#fff;text-decoration:none;padding:8px 20px;border-radius:20px;font-weight:bold;font-size:14px;display:inline-block;margin-top:8px}
+nav{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;background:var(--c);padding:10px;box-shadow:0 2px 8px rgba(0,0,0,.1);position:sticky;top:0;z-index:99}
+nav button{background:transparent;border:1px solid var(--s);color:var(--t);padding:6px 14px;border-radius:20px;cursor:pointer;font-weight:bold;font-size:14px}
 nav button.active,nav button:hover{background:var(--p);color:#fff}
-.box{max-width:920px;margin:1.2rem auto;padding:0 1rem}
-.sec{display:none;background:var(--c);padding:1.4rem;border-radius:12px;border:1px solid var(--b);box-shadow:0 3px 12px rgba(0,0,0,.04)}
+.box{max-width:900px;margin:20px auto;padding:0 15px}
+.sec{display:none;background:var(--c);padding:20px;border-radius:12px;border:1px solid var(--b)}
 .sec.active{display:block}
-h2{color:var(--s);margin-bottom:1rem;border-bottom:2px solid var(--g);padding-bottom:.4rem;font-size:1.35rem}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-bottom:.8rem}
-select,input{width:100%;padding:.65rem;border:1px solid var(--b);border-radius:8px;background:var(--bg);color:var(--t);font-size:.95rem}
-audio{width:100%;margin:.6rem 0}
-.hint{font-size:.85rem;opacity:.8;margin-bottom:.6rem;background:var(--bg);padding:.4rem .8rem;border-radius:6px}
-.quran{font-family:'Amiri',serif;font-size:1.75rem;line-height:2.5;text-align:justify;background:var(--bg);padding:1.2rem;border-radius:8px;max-height:480px;overflow-y:auto;border:1px solid var(--b)}
+h2{color:var(--s);margin-bottom:15px;border-bottom:2px solid var(--g);padding-bottom:6px;font-size:20px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px}
+select,input{width:100%;padding:10px;border:1px solid var(--b);border-radius:8px;background:var(--bg);color:var(--t);font-size:15px}
+audio{width:100%;margin:10px 0}
+.quran{font-size:22px;line-height:2.2;text-align:justify;background:var(--bg);padding:18px;border-radius:8px;max-height:460px;overflow-y:auto;border:1px solid var(--b)}
 .ayah{cursor:pointer;padding:2px 4px;border-radius:4px}
-.ayah:hover{background:rgba(201,162,39,.25)}
-.p-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:.8rem;text-align:center}
-.p-card{background:var(--bg);padding:.9rem;border-radius:10px;border-top:3px solid var(--g)}
-.r-banner{background:linear-gradient(135deg,#09261d,#1b4332);color:#fff;padding:1.2rem;border-radius:10px;text-align:center;border:2px solid var(--g);margin-bottom:1rem}
-.cd-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;max-width:420px;margin:.8rem auto}
-.cd-box{background:rgba(255,255,255,.1);padding:.5rem;border-radius:8px}
-.cd-box span{display:block;font-size:1.4rem;font-weight:700;color:var(--g)}
-.juz-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(85px,1fr));gap:.5rem;margin:1rem 0}
-.juz{background:var(--bg);border:1px solid var(--b);padding:.5rem;border-radius:6px;text-align:center;cursor:pointer;font-size:.85rem;user-select:none}
-.juz.done{background:var(--g);color:#09261d;font-weight:700;border-color:var(--g)}
-.dhikr{background:var(--bg);padding:1rem;border-radius:8px;margin-bottom:.8rem;border-right:4px solid var(--g);cursor:pointer;user-select:none}
-.badge{background:var(--p);color:#fff;padding:.2rem .75rem;border-radius:12px;font-size:.85rem;float:left}
-.btn-main{background:var(--p);color:#fff;border:none;padding:.8rem 2rem;font-size:1.1rem;border-radius:30px;cursor:pointer;margin:.4rem;font-weight:700}
-.btn-red{background:#c0392b;padding:.5rem 1.4rem;font-size:.95rem}
-.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:999;justify-content:center;align-items:center;padding:1rem}
-.modal-in{background:var(--c);color:var(--t);max-width:560px;width:100%;padding:1.4rem;border-radius:12px;border-top:4px solid var(--g)}
-footer{text-align:center;padding:1.5rem;opacity:.85;font-size:.9rem;margin-top:1.5rem}
-@media(max-width:600px){.grid2{grid-template-columns:1fr}header h1{font-size:1.75rem}}
+.ayah:hover{background:rgba(201,162,39,.3)}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;text-align:center}
+.pc{background:var(--bg);padding:12px;border-radius:10px;border-top:3px solid var(--g)}
+.rb{background:#09261d;color:#fff;padding:18px;border-radius:10px;text-align:center;border:2px solid var(--g);margin-bottom:15px}
+.cg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:400px;margin:12px auto}
+.cb{background:rgba(255,255,255,.1);padding:8px;border-radius:8px}
+.cb span{display:block;font-size:20px;font-weight:bold;color:var(--g)}
+.jg{display:grid;grid-template-columns:repeat(auto-fill,minmax(80px,1fr));gap:6px;margin:12px 0}
+.jz{background:var(--bg);border:1px solid var(--b);padding:8px;border-radius:6px;text-align:center;cursor:pointer;font-size:13px}
+.jz.done{background:var(--g);color:#09261d;font-weight:bold}
+.dk{background:var(--bg);padding:14px;border-radius:8px;margin-bottom:10px;border-right:4px solid var(--g);cursor:pointer}
+.bdg{background:var(--p);color:#fff;padding:2px 10px;border-radius:12px;font-size:13px;float:left}
+.bm{background:var(--p);color:#fff;border:none;padding:10px 25px;font-size:16px;border-radius:25px;cursor:pointer;margin:5px;font-weight:bold}
+.md{display:none;position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:999;justify-content:center;align-items:center;padding:15px}
+.mi{background:var(--c);color:var(--t);max-width:550px;width:100%;padding:20px;border-radius:12px;border-top:4px solid var(--g)}
+footer{text-align:center;padding:20px;opacity:.85;font-size:14px}
+@media(max-width:600px){.g2{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-
-<div class="top-bar">
-    <div>
-        <span>إذاعة القرآن: </span>
-        <select id="rSt" onchange="chRad()" style="width:auto;padding:.2rem">
-            <option value="https://radiojar.com">القاهرة (مباشر)</option>
-            <option value="https://radiojar.com">مكة المكرمة</option>
-        </select>
-        <button class="btn-sm" id="rBtn" onclick="tgRad()">تشغيل</button>
-    </div>
-    <button class="btn-sm" onclick="tgDark()">الوضع الليلي</button>
+<div class="top">
+<div>
+<span>إذاعة القرآن: </span>
+<select id="rS" onchange="cR()" style="width:auto;padding:4px">
+<option value="https://radiojar.com">القاهرة (مباشر)</option>
+<option value="https://radiojar.com">مكة المكرمة</option>
+</select>
+<button class="btn-s" id="rB" onclick="tR()">تشغيل</button>
 </div>
-<audio id="radAud"></audio>
+<button class="btn-s" onclick="document.body.classList.toggle('dark')">الوضع الليلي</button>
+</div>
+<audio id="rA"></audio>
 
 <header>
-    <div id="hDate" style="color:var(--g);font-weight:700"></div>
-    <h1>صدقة جارية عن روح والدي / صدقي صالح</h1>
-    <p>رحمه الله وغفر له وأسكنه فسيح جناته</p>
-    <div class="dua">"اللهم اغفر لعبدك <strong>صدقي صالح</strong> وارحمه، وعافه واعفُ عنه، وأكرم نزله، ووسّع مدخله، واجعل القرآن الكريم ربيع قلبه، ونور قبره، وشفيعاً له يوم يلقاك"</div>
-    <a class="wa" id="waBtn" target="_blank">مشاركة الصفحة عبر واتساب</a>
+<div id="hD" style="color:var(--g);font-weight:bold"></div>
+<h1>صدقة جارية عن روح والدي / صدقي صالح</h1>
+<p>رحمه الله وغفر له وأسكنه فسيح جناته</p>
+<div class="dua">"اللهم اغفر لعبدك <strong>صدقي صالح</strong> وارحمه، وعافه واعفُ عنه، وأكرم نزله، ووسّع مدخله، واجعل القرآن الكريم ربيع قلبه، ونور قبره، وشفيعاً له يوم يلقاك"</div>
+<a class="wa" id="wB" target="_blank">مشاركة الصفحة عبر واتساب</a>
 </header>
 
 <nav>
-    <button class="active" onclick="tab('q',this)">القرآن والتفسير</button>
-    <button onclick="tab('r',this)">رمضانيات</button>
-    <button onclick="tab('a',this)">الأذكار</button>
-    <button onclick="tab('p',this)">مواقيت الصلاة</button>
-    <button onclick="tab('t',this)">السبحة والزكاة</button>
+<button class="active" onclick="tb('q',this)">القرآن والتفسير</button>
+<button onclick="tb('r',this)">رمضانيات</button>
+<button onclick="tb('a',this)">الأذكار</button>
+<button onclick="tb('p',this)">مواقيت الصلاة</button>
+<button onclick="tb('t',this)">السبحة والزكاة</button>
 </nav>
 
 <div class="box">
-    <div id="q" class="sec active">
-        <h2>القرآن الكريم (استماع وقراءة وتفسير)</h2>
-        <div class="grid2">
-            <select id="rec" onchange="aud()">
-                <optgroup label="دولة التلاوة المصرية">
-                    <option value="https://mp3quran.net">عبد الباسط عبد الصمد</option>
-                    <option value="https://mp3quran.net">محمد صديق المنشاوي</option>
-                    <option value="https://mp3quran.net">محمود خليل الحصري</option>
-                    <option value="https://mp3quran.net">محمد جبريل</option>
-                    <option value="https://mp3quran.net">مصطفى إسماعيل</option>
-                    <option value="https://mp3quran.net">محمود علي البنا</option>
-                </optgroup>
-                <optgroup label="أئمة الحرمين الشريفين">
-                    <option value="https://mp3quran.net">ماهر المعيقلي</option>
-                    <option value="https://mp3quran.net">عبد الرحمن السديس</option>
-                    <option value="https://mp3quran.net">سعود الشريم</option>
-                    <option value="https://mp3quran.net">ياسر الدوسري</option>
-                    <option value="https://mp3quran.net">ناصر القطامي</option>
-                    <option value="https://mp3quran.net">بندر بليلة</option>
-                    <option value="https://mp3quran.net">أحمد العجمي</option>
-                </optgroup>
-                <optgroup label="قراء العالم الإسلامي">
-                    <option value="https://mp3quran.net" selected>مشاري راشد العفاسي</option>
-                    <option value="https://mp3quran.net">سعد الغامدي</option>
-                    <option value="https://mp3quran.net">فارس عباد</option>
-                    <option value="https://mp3quran.net">إبراهيم الأخضر</option>
-                    <option value="https://mp3quran.net">هزاع البلوشي</option>
-                </optgroup>
-            </select>
-            <select id="sur" onchange="loadS()"></select>
-        </div>
-        <audio id="qAud" controls></audio>
-        <div class="hint">اضغط على أي آية لقراءة التفسير الميسر لها مباشرة • يتم حفظ القارئ وآخر سورة تلقائياً</div>
-        <div id="qTxt" class="quran">جاري تحميل السورة...</div>
-    </div>
+<div id="q" class="sec active">
+<h2>القرآن الكريم (استماع وقراءة وتفسير)</h2>
+<div class="g2">
+<select id="rc" onchange="au()">
+<option value="https://mp3quran.net" selected>مشاري راشد العفاسي</option>
+<option value="https://mp3quran.net">عبد الباسط عبد الصمد</option>
+<option value="https://mp3quran.net">محمد صديق المنشاوي</option>
+<option value="https://mp3quran.net">محمود خليل الحصري</option>
+<option value="https://mp3quran.net">ماهر المعيقلي</option>
+<option value="https://mp3quran.net">عبد الرحمن السديس</option>
+<option value="https://mp3quran.net">سعود الشريم</option>
+<option value="https://mp3quran.net">ياسر الدوسري</option>
+<option value="https://mp3quran.net">ناصر القطامي</option>
+<option value="https://mp3quran.net">سعد الغامدي</option>
+<option value="https://mp3quran.net">فارس عباد</option>
+<option value="https://mp3quran.net">أحمد العجمي</option>
+</select>
+<select id="sr" onchange="lS()"></select>
+</div>
+<audio id="qA" controls></audio>
+<p style="font-size:13px;opacity:.8;margin-bottom:8px">اضغط على أي آية لقراءة التفسير الميسر لها مباشرة</p>
+<div id="qT" class="quran">جاري تحميل السورة...</div>
+</div>
 
-    <div id="r" class="sec">
-        <h2>نفحات شهر رمضان المبارك 1448 هـ</h2>
-        <div class="r-banner">
-            <h3>العد التنازلي لشهر رمضان</h3>
-            <div class="cd-grid">
-                <div class="cd-box"><span id="cd-d">--</span>يوم</div>
-                <div class="cd-box"><span id="cd-h">--</span>ساعة</div>
-                <div class="cd-box"><span id="cd-m">--</span>دقيقة</div>
-                <div class="cd-box"><span id="cd-s">--</span>ثانية</div>
-            </div>
-            <p>الإمساك اليوم: <strong id="imsak">--:--</strong> | الإفطار اليوم: <strong id="iftar">--:--</strong></p>
-        </div>
-        <h3>متتبع الختمة بنية إهدائها لـ (صدقي صالح): <span id="jCnt">0</span>/30</h3>
-        <div class="juz-grid" id="jGrid"></div>
-    </div>
+<div id="r" class="sec">
+<h2>نفحات شهر رمضان المبارك 1448 هـ</h2>
+<div class="rb">
+<h3>العد التنازلي لشهر رمضان</h3>
+<div class="cg">
+<div class="cb"><span id="cd">--</span>يوم</div>
+<div class="cb"><span id="ch">--</span>ساعة</div>
+<div class="cb"><span id="cm">--</span>دقيقة</div>
+<div class="cb"><span id="cs">--</span>ثانية</div>
+</div>
+<p>الإمساك اليوم: <strong id="im">--:--</strong> | الإفطار اليوم: <strong id="if">--:--</strong></p>
+</div>
+<h3>متتبع الختمة بنية إهدائها لـ (صدقي صالح): <span id="jC">0</span>/30</h3>
+<div class="jg" id="jG"></div>
+</div>
 
-    <div id="a" class="sec">
-        <h2>أذكار مختارة وأدعية للمتوفى (اضغط للعد)</h2>
-        <div id="aList"></div>
-    </div>
+<div id="a" class="sec">
+<h2>أذكار مختارة وأدعية للمتوفى (اضغط للعد)</h2>
+<div id="aL"></div>
+</div>
 
-    <div id="p" class="sec">
-        <h2>مواقيت الصلاة اليوم</h2>
-        <p id="loc" style="margin-bottom:.8rem">جاري تحديد الموقع...</p>
-        <div class="p-grid" id="pGrid"></div>
-    </div>
+<div id="p" class="sec">
+<h2>مواقيت الصلاة اليوم</h2>
+<p id="lc" style="margin-bottom:10px">جاري تحديد الموقع...</p>
+<div class="pg" id="pG"></div>
+</div>
 
-    <div id="t" class="sec" style="text-align:center">
-        <h2>السبحة الإلكترونية</h2>
-        <select id="tPhr" style="max-width:360px;margin:0 auto">
-            <option>اللهم اغفر لوالدي صدقي صالح وارحمه</option>
+<div id="t" class="sec" style="text-align:center">
+<h2>السبحة الإلكترونية</h2>
+<select style="max-width:350px;margin:0 auto">
+<option>اللهم اغفر لوالدي صدقي صالح وارحمه</option>
+<option>سبحان الله وبحمده، سبحان الله العظيم</option>
+<option>أستغفر الله العظيم وأتوب إليه</option>
+<option>اللهم صلِّ وسلم على نبينا محمد</option>
+</select>
+<div id="tC" style="font-size:55px;font-weight:bold;color:var(--s);margin:10px 0">0</div>
+<button class="bm" onclick="document.getElementById('tC').textContent=++tc">تسبيح</button>
+<button class="bm" style="background:#c0392b" onclick="tc=0;document.getElementById('tC').textContent=0">تصفير</button>
+<hr style="margin:20px 0;border:0;border-top:1px solid var(--b)">
+<h2>حاسبة زكاة المال (2.5%)</h2>
+<input type="number" placeholder="أدخل المبلغ المدخر" oninput="document.getElementById('zO').textContent=((+this.value||0)*0.025).toLocaleString()" style="max-width:300px;margin:10px auto;display:block">
+<p style="font-size:18px;font-weight:bold">الزكاة الواجبة: <span id="zO">0</span></p>
+</div>
+</div>
+
+<div class="md" id="md" onclick="if(event.target===this)this.style.display='none'">
+<div class="mi">
+<h3 style="color:var(--s);margin-bottom:8px">التفسير الميسر</h3>
+<p id="mA" style="font-size:18px;color:var(--g);margin-bottom:8px"></p>
+<p id="mT"></p>
+<button class="btn-s" style="margin-top:12px" onclick="document.getElementById('md').style.display='none'">إغلاق</button>
+</div>
+</div>
+
+<footer>نسألكم الدعاء بالرحمة والمغفرة للمغفور له بإذن الله <strong>صدقي صالح</strong></footer>
+<script>
+var tc = 0, rP = 0, tf = [];
+var rA = document.getElementById('rA');
+
+function tR() {
+    if (!rP) {
+        rA.src = document.getElementById('rS').value;
+        rA.play();
+        document.getElementById('rB').textContent = 'إيقاف';
+        rP = 1;
+    } else {
+        rA.pause();
+        document.getElementById('rB').textContent = 'تشغيل';
+        rP = 0;
+    }
+}
+
+function cR() {
+    if (rP) {
+        rA.src = document.getElementById('rS').value;
+        rA.play();
+    }
+}
+
+document.getElementById('wB').href = "https://whatsapp.com" + encodeURIComponent("صدقة جارية عن روح والدي صدقي صالح:\n" + location.href);
+
+function tb(id, b) {
+    document.querySelectorAll('.sec').forEach(function(x) { x.classList.remove('active'); });
+    document.querySelectorAll('nav button').forEach(function(x) { x.classList.remove('active'); });
+    document.getElementById(id).classList.add('active');
+    b.classList.add('active');
+}
+
+var sr = document.getElementById('sr');
+var rc = document.getElementById('rc');
+if (localStorage.getItem('rc')) rc.value = localStorage.getItem('rc');
+
+fetch('https://alquran.cloud')
+    .then(function(r) { return r.json(); })
+    .then(function(d) {
+        d.data.forEach(function(s) {
+            var o = document.createElement('option');
+            o.value = s.number;
+            o.textContent = s.number + '. ' + s.name;
+            sr.appendChild(o);
+        });
+        sr.value = localStorage.getItem('sur') || 1;
+        lS();
+    });
+
+function lS() {
+    var n = sr.value || 1;
+    localStorage.setItem('sur', n);
+    au();
+    document.getElementById('qT').innerHTML = 'جاري تحميل الآيات...';
+    Promise.all([
+        fetch('https://alquran.cloud' + n).then(function(r) { return r.json(); }),
+        fetch('https://alquran.cloud' + n + '/ar.muyassar').then(function(r) { return r.json(); })
+    ]).then(function(res) {
+        tf = res[1].data.ayahs;
+        document.getElementById('qT').innerHTML = res[0].data.ayahs.map(function(a, i) {
+            return '<span class="ayah" onclick="sT(' + i + ')">' + a.text + ' ﴿' + a.numberInSurah + '﴾</span>';
+        }).join(' ');
+    });
+}
+
+function au() {
+    localStorage.setItem('rec', rc.value);
+    var num = String(sr.value || 1);
+    while (num.length < 3) num = '0' + num;
+    document.getElementById('qA').src = rc.value + num + '.mp3';
+}
+
+function sT(i) {
+    var spans = document.querySelectorAll('.ayah');
+    document.getElementById('mA').textContent = spans[i] ? spans[i].textContent : '';
+    document.getElementById('mT').textContent = tf[i] ? tf[i].text : '';
+    document.getElementById('md').style.display = 'flex';
+}
+
+function lP(la, lo, lb) {
+    var u = la ? ('https://aladhan.com' + la + '&longitude=' + lo + '&method=4') : 'https://aladhan.com';
+    fetch(u).then(function(r) { return r.json(); }).then(function(d) {
+        var t = d.data.timings;
+        var h = d.data.date.hijri;
+        document.getElementById('hD').textContent = h.weekday.ar + ' ' + h.day + ' ' + h.month.ar + ' ' + h.year + ' هـ';
+        document.getElementById('lc').textContent = 'التوقيت حسب: ' + lb;
+        document.getElementById('im').textContent = t.Fajr;
+        document.getElementById('if').textContent = t.Maghrib;
+        var ps = [['الفجر', t.Fajr], ['الشروق', t.Sunrise], ['الظهر', t.Dhuhr], ['العصر', t.Asr], ['المغرب', t.Maghrib], ['العشاء', t.Isha]];
+        document.getElementById('pG').innerHTML = ps.map(function(x) {
+            return '<div class="pc"><h3>' + x[0] + '</h3><strong>' + x[1] + '</strong></div>';
+        }).join('');
+    });
+}
+
+if (navigator.geolocation) {
+    navigator.geolocation.getCurrentPosition(
+        function(p) { lP(p.coords.latitude, p.coords.longitude, 'موقعك الحالي'); },
+        function() { lP(null, null, 'الرياض'); }
+    );
+} else {
+    lP(null, null, 'الرياض');
+}
+
+var rSt = new Date('2027-02-08T00:00:00').getTime();
+setInterval(function() {
+    var df = rSt - Date.now();
+    if (df > 0) {
+        document.getElementById('cd').textContent = Math.floor(df / 86400000);
+        document.getElementById('ch').textContent = Math.floor((df % 86400000) / 3600000);
+        document.getElementById('cm').textContent = Math.floor((df % 3600000) / 60000);
+        document.getElementById('cs').textContent = Math.floor((df % 60000) / 1000);
+    }
+}, 1000);
+
+var jD = JSON.parse(localStorage.getItem('jD') || '[]');
+function rJ() {
+    var g = document.getElementById('jG');
+    g.innerHTML = '';
+    for (var i = 1; i <= 30; i++) {
+        (function(idx) {
+            var d = document.createElement('div');
+            d.className = 'jz' + (jD.indexOf(idx) > -1 ? ' done' : '');
+            d.textContent = 'الجزء ' + idx;
+            d.onclick = function() {
+                if (jD.indexOf(idx) > -1) jD = jD.filter(function(x) { return x !== idx; });
+                else jD.push(idx);
+                localStorage.setItem('jD', JSON.stringify(jD));
+                rJ();
+            };
+            g.appendChild(d);
+        })(i);
+    }
+    document.getElementById('jC').textContent = jD.length;
+}
+rJ();
+
+var ak = [
+    ["اللَّهُمَّ اغْفِرْ لـ (صدقي صالح) وَارْحَمْهُ، وَعَافِهِ وَاعْفُ عَنْهُ، وَأَكْرِمْ نُزُلَهُ، وَوَسِّعْ مُدْخَلَهُ.", 1],
+    ["اللَّهُمَّ اجْعَلْ قَبْرَهُ رَوْضَةً مِنْ رِيَاضِ الْجَنَّةِ، وَلَا تَجْعَلْهُ حُفْرَةً مِنْ حُفَرِ النَّارِ.", 1],
+    ["أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ.", 1],
+    ["سُبْحَانَ اللَّهِ وَبِحَمْدِهِ: عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ.", 3],
+    ["بِسْمِ اللَّهِ الَّذِي لاَ يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الأَرْضِ وَلاَ فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ.", 3],
+    ["أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ.", 3]
+];
+
+ak.forEach(function(x) {
+    var d = document.createElement('div');
+    d.className = 'dk';
+    d.innerHTML = '<span>' + x[0] + '</span> <span class="bdg">' + x[1] + '</span>';
+    d.onclick = function() {
+        var b = d.querySelector('.bdg');
+        var v = parseInt(b.textContent);
+        if (v > 0) b.textContent = v - 1;
+        if (v - 1 === 0) d.style.opacity = '0.45';
+    };
+    document.getElementById('aL').appendChild(d);
+});
+</script>
+</body>
+</html>
